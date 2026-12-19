@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "com.chetopad"
     compileSdk = 35
-    defaultConfig { applicationId = "com.chetopad"; minSdk = 26; targetSdk = 35; versionCode = 1; versionName = "1.0" }
+    defaultConfig { applicationId = "com.chetopad"; minSdk = 26; targetSdk = 35; versionCode = 2; versionName = "1.1" }
     buildFeatures { compose = true }
     androidResources { noCompress += listOf("wav") }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
